@@ -198,6 +198,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Nebula-Block-Data/nebulablock-mcp-server](https://github.com/Nebula-Block-Data/nebulablock-mcp-server)** integrates with the fastmcp library to expose the full range of NebulaBlock API functionalities as accessible tools
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion official MCP server
 - **[Notte](https://github.com/nottelabs/notte/tree/main/packages/notte-mcp)** - Leverage Notte Web AI agents & cloud browser sessions for scalable browser automation & scraping workflows
+- **[Noidium (Parano1d)](https://docs.noidium.com/mcp)** - Official hosted OAuth 2.1 [Parano1d MCP Server](https://mcp.noidium.com/mcp) and keyless [Parano1d Data Provider API](https://docs.noidium.com/) with 60+ tools for live NOID/USD prices, OHLCV technical analysis, wallet forensics, SafeTrade depth, ONE staking, NFTs, mempool, and non-custodial human-approved transactions.
 - **[Norman Finance](https://github.com/norman-finance/norman-mcp-server)** - MCP server for managing accounting and taxes with Norman Finance.
 - **[OceanBase](https://github.com/oceanbase/mcp-oceanbase)** - MCP Server for OceanBase database and its tools
 - **[Octagon](https://github.com/OctagonAI/octagon-mcp-server)** - Deliver real-time investment research with extensive private and public market data.
