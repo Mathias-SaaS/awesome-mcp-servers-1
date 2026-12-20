@@ -85,6 +85,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Chroma Package Search](https://trychroma.com/package-search)** - Add to coding agents like Claude or Cursor to give them the ability to understand and better use thousands of dependencies.
 - **[Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp)** - Predict anything with Chronulus AI forecasting and prediction agents.
 - **[CircleCI](https://github.com/CircleCI-Public/mcp-server-circleci)** - Enable AI Agents to fix build failures from CircleCI.
+- **[Clayton Cybersecurity](https://github.com/claytoncybersecurity/claytoncyber-mcp)** - Free zero-auth Streamable HTTP MCP server (`https://claytoncyber.com/mcp`) exposing 15 passive cybersecurity, DMARC/DNSSEC, CISA KEV, MCP security-lint, U.S./Florida compliance, and Threat Wire tools from [Clayton Cybersecurity](https://claytoncyber.com/).
 - **[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse)** - Query your [ClickHouse](https://clickhouse.com/) database server.
 - **[Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare)** - Deploy, configure & interrogate your resources on the Cloudflare developer platform (e.g. Workers/KV/R2/D1)
 - **[Cloudbet](https://github.com/cloudbet/sports-mcp-server)** – Structured sports and esports data via Cloudbet API: fixtures, live odds, stake limits, and markets.
